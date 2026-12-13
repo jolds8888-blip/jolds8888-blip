@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Telegram-@dmitry__vac-10b981?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @dmitry_vac"></a>
-  <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-6_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+  <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-7_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
   <a href="#-custom-engineering--bespoke-systems"><img src="https://img.shields.io/badge/Custom_Dev-Available-0f172a?style=for-the-badge" alt="Custom Engineering"></a>
 </p>
 
@@ -41,7 +41,8 @@
 | [**`agy-sentinel-plugin`**](https://github.com/jolds8888-blip/agy-sentinel-plugin) | **Python Hooks + `agy_doctor` CLI**<br/>Native Antigravity lifecycle hooks (`PreToolUse`, `PostToolUse`, `Stop`) | Blocks destructive commands, compresses noisy logs, persists `.agy_sentinel/SESSION_SNAPSHOT.md` |
 | [**`hybrid-vfx-skills-v2`**](https://github.com/jolds8888-blip/hybrid-vfx-skills-v2) | **Python + FFmpeg + Canvas UI + TSX**<br/>Git diff -> 9:16 Safe-Zone release reels, ARAP Pin Picker UI &amp; `<BeatProp />` | Browser `--pins-json` rig integration, 4-frame QA previews, two-pass `-14 LUFS` audio mixing |
 | [**`hybrid-vfx-skills`**](https://github.com/jolds8888-blip/hybrid-vfx-skills) | **Python `pwarp` + `librosa` + Agent Skills**<br/>v1 Foundation: beat-synced CPU object physics &amp; Colab T4 MCP playbook | **4.6x CPU speedup** (`delta=64`, `mp.Pool`), mandatory `runtime.unassign()` GPU guard |
-| [**`quant-crypto-bot-architecture`**](https://github.com/jolds8888-blip/quant-crypto-bot-architecture) | **Rust L2 Core + Go Execution Mesh + Python/PyTorch**<br/>Polyglot fintech trading architecture vs pure-Python bottlenecks | Fixed-point Rust `OrderBook`, Go `exec-gateway` (`584 ns/op` across 50k ticks), `CircuitBreaker` &amp; `async_retry` |
+| [**`quant-crypto-bot-architecture`**](https://github.com/jolds8888-blip/quant-crypto-bot-architecture) | **Rust L2 Core + Go Execution Mesh + Python/PyTorch**<br/>Polyglot fintech trading architecture vs pure-Python bottlenecks | Fixed-point Rust `OrderBook`, Go `exec-gateway` (`519 ns/op` across 50k ticks), `CircuitBreaker` &amp; `async_retry` |
+| [**`n8n-go-webhook-relay`**](https://github.com/jolds8888-blip/n8n-go-webhook-relay) | **Pure Go 1.21 Relay + Embedded Web UI + n8n Workflows**<br/>Zero-dep HMAC/idempotency ingress shield, retries &amp; DLQ replay | Constant-time `HMAC-SHA256`, TTL dedupe, atomic disk DLQ + Telegram push alerts, `docker-compose.yml` |
 
 ---
 
