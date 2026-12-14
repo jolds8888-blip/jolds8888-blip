@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Telegram-10b981?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-10_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+  <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-11_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
   <a href="#-custom-engineering--bespoke-systems"><img src="https://img.shields.io/badge/Custom_Dev-Available-0f172a?style=for-the-badge" alt="Custom Engineering"></a>
 </p>
 
@@ -44,6 +44,7 @@
 | [**`hybrid-vfx-skills`**](https://github.com/jolds8888-blip/hybrid-vfx-skills) | **Python `pwarp` + `librosa` + Agent Skills**<br/>v1 Foundation: beat-synced CPU object physics &amp; Colab T4 MCP playbook | **4.6x CPU speedup** (`delta=64`, `mp.Pool`), mandatory `runtime.unassign()` GPU guard |
 | [**`quant-crypto-bot-architecture`**](https://github.com/jolds8888-blip/quant-crypto-bot-architecture) | **Rust L2 Core + Go Execution Mesh + Python/PyTorch**<br/>Polyglot fintech trading architecture vs pure-Python bottlenecks | Fixed-point Rust `OrderBook`, Go `exec-gateway` (`519 ns/op` across 50k ticks), `CircuitBreaker` &amp; `async_retry` |
 | [**`n8n-go-webhook-relay`**](https://github.com/jolds8888-blip/n8n-go-webhook-relay) | **Pure Go 1.21 Relay + Embedded Web UI + n8n Workflows**<br/>Zero-dep HMAC/idempotency ingress shield, retries &amp; DLQ replay | Constant-time `HMAC-SHA256`, TTL dedupe, atomic disk DLQ + Telegram push alerts, `docker-compose.yml` |
+| [**`n8n-ai-cost-guard`**](https://github.com/jolds8888-blip/n8n-ai-cost-guard) | **Pure Go 1.21 LLM Proxy + Web Firewall + Telegram Bot**<br/>Daily USD caps, prompt loop circuit-breaker &amp; secret/PII masking | Hard `HTTP 402` caps, `HTTP 429` loop guard, `sk-`/PII redaction, 1-tap `+$2` Telegram budget boost |
 | [**`n8n-ai-ops-pack`**](https://github.com/jolds8888-blip/n8n-ai-ops-pack) | **3 n8n AI Workflows + Python Validator &amp; HMAC CLI**<br/>LLM lead triage, incident root-cause diagnostics &amp; KPI briefings | Graph edge validation, zero-secret CI checks &amp; HMAC webhook simulator for `n8n-go-webhook-relay` |
 | [**`tg-ops-commander`**](https://github.com/jolds8888-blip/tg-ops-commander) | **Pure Go 1.21 Telegram Server &amp; Docker Ops Bot**<br/>User-ID RBAC allowlist, `/proc` telemetry, Docker log tail &amp; watchdog | ~5 MB static binary, 0 external deps, 2-step allowlisted container restarts &amp; `-race` mock-API tests |
 
