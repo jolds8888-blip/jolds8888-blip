@@ -5,11 +5,11 @@
 </p>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=780&lines=SYSTEM+STATUS:+ACTIVE;GO+CONCURRENCY+%2B+PYTHON+AST+ENGINES;ANTIGRAVITY+2.0+MCP+APPS+%26+DEV+TOOLING;BESPOKE+AUTOMATION:+%40dmitry_vac" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=780&lines=SYSTEM+STATUS:+ACTIVE;GO+CONCURRENCY+%2B+PYTHON+AST+ENGINES;ANTIGRAVITY+2.0+MCP+APPS+%26+DEV+TOOLING;BESPOKE+SYSTEMS+%26+N8N+AUTOMATION" alt="Typing SVG" />
 </p>
 
 <p>
-  <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Telegram-@dmitry__vac-10b981?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @dmitry_vac"></a>
+  <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Telegram-10b981?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-7_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
   <a href="#-custom-engineering--bespoke-systems"><img src="https://img.shields.io/badge/Custom_Dev-Available-0f172a?style=for-the-badge" alt="Custom Engineering"></a>
 </p>
@@ -93,7 +93,9 @@ flowchart LR
 
 > Looking for **custom Go backends, Telegram automation bots, Antigravity / MCP integrations, AI workflow guardrails, or automated video/FFmpeg pipelines** tailored to your requirements?
 >
-> Message directly on Telegram: **[`t.me/dmitry_vac`](https://t.me/dmitry_vac)** (`@dmitry_vac`)
+> Use the **[Telegram button](https://t.me/dmitry_vac)** below or at the top of this page to message directly about custom builds:
+>
+> <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Message_on-Telegram-10b981?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 
 <div align="center">
   <br/>
