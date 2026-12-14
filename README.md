@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Telegram-10b981?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-9_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+  <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-10_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
   <a href="#-custom-engineering--bespoke-systems"><img src="https://img.shields.io/badge/Custom_Dev-Available-0f172a?style=for-the-badge" alt="Custom Engineering"></a>
 </p>
 
@@ -36,6 +36,7 @@
 
 | Project | Stack &amp; Core Capability | Measured Highlights |
 | :--- | :--- | :--- |
+| [**`agy-mission-control-v2`**](https://github.com/jolds8888-blip/agy-mission-control-v2) | **Go 1.21 Director + Whisper STT + Antigravity Hooks + MCP App UI**<br/>Voice-to-task Telegram orchestrator, parallel `agy` workers &amp; Walk-Away approvals | Groq/OpenAI/local voice STT, `PreToolUse` &amp; `Stop` button gates, `ask_telegram_choice` MCP tool |
 | [**`agy-mission-control`**](https://github.com/jolds8888-blip/agy-mission-control) | **Go 1.22 + TypeScript (`ext-apps`)**<br/>Interactive Antigravity side-pane UI + Go Telegram Bot API bridge | Single ~7 MB embedded binary, 1-click Telegram ping, `/status`, `/tasks`, `/snapshot` bot daemon |
 | [**`ast-context-slicer`**](https://github.com/jolds8888-blip/ast-context-slicer) | **Pure Python 3.10+ (`ast` + Brace Scanner)**<br/>Surgical AST MCP server (`outline_file`, `read_symbol`, `impact_radius`) | **89.3% token reduction** measured on real Go/TS repos (`13,782 -> 1,481` tokens), 0 dependencies |
 | [**`agy-sentinel-plugin`**](https://github.com/jolds8888-blip/agy-sentinel-plugin) | **Python Hooks + `agy_doctor` CLI**<br/>Native Antigravity lifecycle hooks (`PreToolUse`, `PostToolUse`, `Stop`) | Blocks destructive commands, compresses noisy logs, persists `.agy_sentinel/SESSION_SNAPSHOT.md` |
