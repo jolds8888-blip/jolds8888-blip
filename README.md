@@ -5,7 +5,7 @@
 </p>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=780&lines=SYSTEM+STATUS:+ACTIVE;GO+CONCURRENCY+%2B+PYTHON+AST+ENGINES;ANTIGRAVITY+2.0+MCP+APPS+%26+DEV+TOOLING;BESPOKE+SYSTEMS+%26+N8N+AUTOMATION" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=780&lines=SYSTEM+STATUS:+ACTIVE;RUST+NLE+%2B+32-TOOL+MCP+CONTENT+FACTORY;GO+CONCURRENCY+%2B+PYTHON+AST+ENGINES;ANTIGRAVITY+2.0+MCP+APPS+%26+N8N+AUTOMATION" alt="Typing SVG" />
 </p>
 
 <p>
@@ -31,7 +31,15 @@
 ## 🚀 Open-Source Antigravity &amp; AI Automation Suite
 
 <p align="center">
-  <img src="assets/ecosystem-architecture.png" alt="Open-Source Automation Suite" width="100%" />
+  <a href="https://github.com/jolds8888-blip/cutflow-studio"><img src="assets/banner-01-cutflow-spotlight.png" alt="CutFlow Studio - Flagship Rust NLE & AI Content Factory" width="100%" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/banner-02-agents-vfx-suite.png" alt="Antigravity 2.0 & Creative Agent Suite" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/banner-03-infra-n8n-quant.png" alt="High-Throughput Go Infrastructure, n8n Guardrails & Quant Architecture" width="100%" />
 </p>
 
 | Project | Stack &amp; Core Capability | Measured Highlights |
