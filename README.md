@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Telegram-10b981?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-11_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+  <a href="https://github.com/jolds8888-blip?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-12_Live_Repos-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
   <a href="#-custom-engineering--bespoke-systems"><img src="https://img.shields.io/badge/Custom_Dev-Available-0f172a?style=for-the-badge" alt="Custom Engineering"></a>
 </p>
 
@@ -20,7 +20,7 @@
 
 ## ⚡ Engineering Focus
 
-**Systems &amp; AI Tooling Architect (`Go` / `Python` / `TypeScript`)** focused on deterministic developer automation, low-overhead concurrency, and production **MCP (Model Context Protocol)** infrastructure built to run fast on lean hardware.
+**Systems &amp; AI Tooling Architect (`Rust` / `Go` / `Python` / `TypeScript`)** focused on deterministic developer automation, low-overhead concurrency, and production **MCP (Model Context Protocol)** infrastructure built to run fast on lean hardware.
 
 - **Zero-Bloat Architecture:** Single static Go binaries, zero-dependency Python stdlib AST tooling, and strict CI/unit-test gates.
 - **Token &amp; Runtime Discipline:** Built real guardrails (`two-strike-pivot`, `ast-context-slicer`) cutting LLM token burn by up to **89.3%** across live multi-file repositories.
@@ -36,6 +36,7 @@
 
 | Project | Stack &amp; Core Capability | Measured Highlights |
 | :--- | :--- | :--- |
+| [**`cutflow-studio`**](https://github.com/jolds8888-blip/cutflow-studio) ([Live Site](https://cut-flow-studio.netlify.app)) | **Rust (Tauri v2 + 48kHz DSP) + React + 32-Tool MCP Server**<br/>Non-destructive multitrack video editor for creators &amp; 24/7 autonomous AI content factory | ~90% LLM token savings (`query_transcript`), `1-image` storyboard QA, Silero VAD + `whisper.cpp`, `-14 LUFS` &amp; mobile `cutflow serve` |
 | [**`agy-mission-control-v2`**](https://github.com/jolds8888-blip/agy-mission-control-v2) | **Go 1.21 Director + Whisper STT + Antigravity Hooks + MCP App UI**<br/>Voice-to-task Telegram orchestrator, parallel `agy` workers &amp; Walk-Away approvals | Groq/OpenAI/local voice STT, `PreToolUse` &amp; `Stop` button gates, `ask_telegram_choice` MCP tool |
 | [**`agy-mission-control`**](https://github.com/jolds8888-blip/agy-mission-control) | **Go 1.22 + TypeScript (`ext-apps`)**<br/>Interactive Antigravity side-pane UI + Go Telegram Bot API bridge | Single ~7 MB embedded binary, 1-click Telegram ping, `/status`, `/tasks`, `/snapshot` bot daemon |
 | [**`ast-context-slicer`**](https://github.com/jolds8888-blip/ast-context-slicer) | **Pure Python 3.10+ (`ast` + Brace Scanner)**<br/>Surgical AST MCP server (`outline_file`, `read_symbol`, `impact_radius`) | **89.3% token reduction** measured on real Go/TS repos (`13,782 -> 1,481` tokens), 0 dependencies |
@@ -75,6 +76,7 @@ flowchart LR
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/Rust-0F172A?style=for-the-badge&logo=rust&logoColor=22D3EE" alt="Rust">
 <img src="https://img.shields.io/badge/Go-0F172A?style=for-the-badge&logo=go&logoColor=22D3EE" alt="Go">
 <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python">
 <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=22D3EE" alt="TypeScript">
